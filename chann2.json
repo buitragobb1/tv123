@@ -150,16 +150,6 @@
    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH_eU2WgBs46DLyrISbcaGVplopoLeZmX6q-J47XzjKA&s"
   },
   {
-   "nombre": "ENT Family",
-   "url": "http://172.17.254.254:80/live/entfamily/entfamily/52.m3u8",
-   "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH_eU2WgBs46DLyrISbcaGVplopoLeZmX6q-J47XzjKA&s"
-  },
-  {
-   "nombre": "ENT Extreme",
-   "url": "http://172.17.254.254:80/live/entxtreme/entxtreme/44.m3u8",
-   "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH_eU2WgBs46DLyrISbcaGVplopoLeZmX6q-J47XzjKA&s"
-  },
-  {
    "nombre": "ENT Music",
    "url": "http://172.17.254.254:80/live/entmusic/entmusic/5.m3u8",
    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH_eU2WgBs46DLyrISbcaGVplopoLeZmX6q-J47XzjKA&s"
