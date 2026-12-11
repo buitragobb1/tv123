@@ -11,37 +11,37 @@
   },
   {
     "nombre": "La Kalle",
-    "url": "http://172.20.2.254:80/live/rcnhd/rcnhd/3.m3u8",
+    "url": "http://172.20.2.254:80/live/lakalle/lakalle/3.m3u8",
     "imagen": "https://caracoltv.brightspotcdn.com/dims4/default/61f954d/2147483647/strip/true/crop/1200x630+0+0/resize/360x189!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F7f%2F7b%2F34cfce694049b6db4b6079f86cf8%2Fla-kalle.jpg"
   },
   {
     "nombre": "Canal 2 Yopal",
-    "url": "http://172.20.2.254:80/live/rcnhd/rcnhd/10.m3u8",
+    "url": "http://172.20.2.254:80/live/canal2/canal2/10.m3u8",
     "imagen": "https://i.postimg.cc/hJjBhLx4/CANAL-DOS.jpg"
   },
   {
     "nombre": "Suram TV | CO",
-    "url": "http://172.20.2.254:80/live/rcnhd/rcnhd/11.m3u8",
+    "url": "http://172.20.2.254:80/live/suram/suram/11.m3u8",
     "imagen": "https://i.postimg.cc/DWZTmrsS/SURAM-TV.jpg"
   },
   {
     "nombre": "RCN Novelas | CO",
-    "url": "http://172.20.2.254:80/live/rcnhd/rcnhd/4.m3u8",
+    "url": "http://172.20.2.254:80/live/rcnnovelas/rcnnovelas/4.m3u8",
     "imagen": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fyt3.ggpht.com%2F-ZUOM6xBxUMw%2FAAAAAAAAAAI%2FAAAAAAAAAAA%2F_-I8vEkAWXw%2Fs900-c-k-no-mo-rj-c0xffffff%2Fphoto.jpg&f=1&nofb=1&ipt=9988d59d8e7420999ba9b65f4e2c17f7eac225c4b22e7508c65629fb40dac8a8"
   },
   {
     "nombre": "NAT GEO HD",
-    "url": "http://172.20.2.254:80/live/rcnhd/rcnhd/6.m3u8",
+    "url": "http://172.20.2.254:80/live/natgeo/natgeo/6.m3u8",
     "imagen": "https://i.postimg.cc/Jy2WXsc7/NAT-GEO.jpg"
   },
   {
     "nombre": "DISCOVERY HD",
-    "url": "http://172.20.2.254:80/live/rcnhd/rcnhd/7.m3u8",
+    "url": "http://172.20.2.254:80/live/dchannel/dchannel/7.m3u8",
     "imagen": "https://brandemia.org/sites/default/files/inline/images/discovery_logo_antes.jpg"
   },
   {
     "nombre": "History Channel HD",
-    "url": "http://172.20.2.254:80/live/rcnhd/rcnhd/5.m3u8",
+    "url": "http://172.20.2.254:80/live/hchannel/hchannel/5.m3u8",
     "imagen": "https://play-lh.googleusercontent.com/C-AXUSiqmHb1K6HnJIths5YSsfYVfmZrNB3b6yuxEIvvqcxkmrHBcWEPkqLhlNk6gDZrSE1r92HIWMlIxWUjOQ"
   },
   {
@@ -61,7 +61,7 @@
   },
   {
     "nombre": "Discovery Kids HD",
-    "url": "http://172.20.2.254:80/live/rcnhd/rcnhd/8.m3u8",
+    "url": "http://172.20.2.254:80/live/dkids/dkids/8.m3u8",
     "imagen": "https://media.sketchfab.com/models/5cabcabf3c7b4d5180275188af0bec7b/thumbnails/0e60648b179a4c8e9bfa80a5398c3d66/00abd2c39348443594b4173622ce4a4a.jpeg"
   },
   {
@@ -71,7 +71,7 @@
   },
   {
     "nombre": "TNT HD",
-    "url": "http://172.20.2.254:80/live/rcnhd/rcnhd/9.m3u8",
+    "url": "http://172.20.2.254:80/live/tnt/tnt/9.m3u8",
     "imagen": "https://hd-report.com/wp-content/uploads/2023/03/TNT-logo-with-background.jpg"
   }
 ]
