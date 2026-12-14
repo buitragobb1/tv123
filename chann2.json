@@ -256,12 +256,12 @@
   },
   {
     "nombre": "ESPN 4 HD",
-    "url": "http://172.17.254.254:80/live/dsports/dsports/18.m3u8",
-    "imagen": "https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/61a4c896fc740bb1476f0225_LOGO_ESPN4%5B2%5D.png"
+    "url": "http://172.17.254.254:80/live/dsports+/dsports+/20.m3u8",
+    "imagen": "https://i.ytimg.com/vi/0xIhjpOnFe4/maxresdefault.jpg"
   },
   {
-    "nombre": "DSPORTS + HD",
-    "url": "http://172.17.254.254:80/live/dsports+/dsports+/20.m3u8",
-    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm0P7leg5VCAST_gUz1nSR-Qx6twQWRcgWQA&s"
+    "nombre": "DSPORTS HD",
+    "url": "http://172.17.254.254:80/live/dsports/dsports/18.m3u8",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDxwutkmKh7CRla_gf0u29QfHN3zkyz9_bIUfd6bshYddt8ap7tVXnzXl_&s=10"
   }
 ]
